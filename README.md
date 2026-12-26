@@ -8,8 +8,8 @@ A web-based parking area management system built with **ASP.NET MVC 5**, **Entit
 
 This project was developed collaboratively by three teammates:
 
-- **Zeynep Seyhan** — Database design and Entity Framework data layer components
-- **Sevde** — Frontend views (Razor/HTML/CSS) and client-side JavaScript (`site.js`)
+- **Zeynep Seyhan İslah** — Database design and Entity Framework data layer components
+- **Sevde Nur Karatut** — Frontend views (Razor/HTML/CSS) and client-side JavaScript (`site.js`)
 - **Ayşenur Soydan** — Backend MVC controllers and application logic
 
 ## Key Features
